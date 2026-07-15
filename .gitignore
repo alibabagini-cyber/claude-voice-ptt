@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+server/server.log
+server/server.pid
+server/glossary.local.txt
+*.pcm
+*.wav
